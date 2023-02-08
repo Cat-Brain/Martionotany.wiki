@@ -1,1 +1,1 @@
-J
+There are many types of enemies in Martionatany, however they all currently follow a simple algorithm for spawns. All enemies in the game are categorised, and upon launching the game it chooses one enemy from each category to spawn in each wave. The number of enemies uses a simple equation, this equation is 1.37^x * 3x - 1 where x is the number of foes.
